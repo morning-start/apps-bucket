@@ -1,12 +1,12 @@
 {
-    "version": "2.40.2",
+    "version": "2.41.0",
     "description": "轻量级屏幕标注工具：通过快捷键在桌面任意位置即时绘制、高亮与标注，适用于演示、教学、会议与录屏。",
     "homepage": "https://github.com/ifer47/markeron",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ifer47/markeron/releases/download/v2.40.2/MarkerOn_2.40.2_x64-setup.exe",
-            "hash": "de1f4b091841738fab0832dd574c1496b348e4408dc729093dd6eab65707aa61"
+            "url": "https://github.com/ifer47/markeron/releases/download/v2.41.0/MarkerOn_2.41.0_x64-setup.exe",
+            "hash": "8e54e64553e94c4265678c4a2fd6c41e03b595be9d021fea32d2dcb926dbdd45"
         }
     },
     "shortcuts": [
