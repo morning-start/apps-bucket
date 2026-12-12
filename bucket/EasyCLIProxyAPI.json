@@ -1,12 +1,12 @@
 {
-    "version": "0.3.144",
+    "version": "0.3.145",
     "description": "CLIProxyAPI 桌面 GUI 客户端。基于 Tauri v2 构建，提供图形化配置界面、自动更新、系统托盘和一键启停功能。",
     "homepage": "https://github.com/router-for-me/EasyCLIProxyAPI",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/router-for-me/EasyCLIProxyAPI/releases/download/v0.3.144/EasyCLIProxyAPI-v0.3.144-Windows-amd64.zip#/EasyCLIProxyAPI.zip",
-            "hash": "683ebf50d4b86bc2d6fc815f2798184844f94be7989aac9896bb4a1c474e9249"
+            "url": "https://github.com/router-for-me/EasyCLIProxyAPI/releases/download/v0.3.145/EasyCLIProxyAPI-v0.3.145-Windows-amd64.zip#/EasyCLIProxyAPI.zip",
+            "hash": "275bd53c5fa8c2c51c556cafa5e3e1b6825db22f9af8e25bd08eda9ca41c9639"
         }
     },
     "extract_dir": "EasyCLIProxyAPI-v0.2.63-Windows-amd64",
