@@ -1,12 +1,12 @@
 {
-    "version": "6.5.6",
+    "version": "6.5.7",
     "description": "One-Click Install All AI Tools - 跨平台桌面应用，一键安装和管理 AI 开发工具",
     "homepage": "https://github.com/edison7009/EchoBird",
     "license": "BUSL-1.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/edison7009/EchoBird/releases/download/v6.5.6/EchoBird_6.5.6_Windows_x64-setup.exe#/dl.7z",
-            "hash": "6f5b63fcd6d47c455e922435341625c315f5e2e5407e7fd5acf1bc6a0efa67a3"
+            "url": "https://github.com/edison7009/EchoBird/releases/download/v6.5.7/EchoBird_6.5.7_Windows_x64-setup.exe#/dl.7z",
+            "hash": "8d7186df32f225b9bee0287a58a84d33b88e3dc60fc068431a009517006b9596"
         }
     },
     "installer": {
