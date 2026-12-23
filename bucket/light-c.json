@@ -1,12 +1,12 @@
 {
-    "version": "2.20.0",
+    "version": "2.20.1",
     "description": "轻量级 Windows C 盘智能清理工具（Tauri 2）：一键垃圾扫描、大文件清理、社交软件缓存专清、系统瘦身与卸载残留分析。",
     "homepage": "https://github.com/Chunyu33/light-c",
     "license": "https://github.com/Chunyu33/light-c/blob/v2.13.0/LICENSE",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Chunyu33/light-c/releases/download/v2.20.0/LightC_2.20.0_x64-setup.exe",
-            "hash": "d4eb94ea2d3108f33d47d88baa7a39557776c4db850157572610bd41de2ed4df"
+            "url": "https://github.com/Chunyu33/light-c/releases/download/v2.20.1/LightC_2.20.1_x64-setup.exe",
+            "hash": "d459314c802bd2364ca18f9cd07ec672df4ed26d2ca70d348cee4c591b3444f5"
         }
     },
     "bin": "LightC",
