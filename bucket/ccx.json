@@ -1,10 +1,10 @@
 {
-    "version": "2.9.37",
+    "version": "2.11.0",
     "description": "Claude / Codex / Gemini API Proxy - 高性能 AI API 代理和协议转换网关",
     "homepage": "https://github.com/BenedictKing/ccx",
     "license": "MIT",
-    "url": "https://github.com/BenedictKing/ccx/releases/download/v2.9.37/CCX-Desktop-2.9.37-windows-amd64-setup.exe#/dl.7z",
-    "hash": "20cd67a318059fedc1b222031c26bf5ca5e6956c7658037abfb70ea2568545ea",
+    "url": "https://github.com/BenedictKing/ccx/releases/download/v2.11.0/CCX-Desktop-2.11.0-windows-amd64-setup.exe#/dl.7z",
+    "hash": "74f513de041c442ca5d1cba73a9b9c395394f627a0a0d13ec7cdfd02f8aacbed",
     "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/BenedictKing/ccx/releases/download/v$version/CCX-Desktop-$version-windows-amd64-setup.exe#/dl.7z"
